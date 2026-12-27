@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.DS_Store
+
+.env*
+!.env.example
+
+# Optional local specimens with stand-alone redistribution restrictions.
+/public/models/realistic_human_heart_-_diagram.glb
+/public/models/human_nervous_system_-_full_body_3d_model.glb
