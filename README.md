@@ -66,3 +66,4 @@ For licensed local use, place the models in `public/models/` under the original 
 
 - `realistic_human_heart_-_diagram.glb`
 - `human_nervous_system_-_full_body_3d_model.glb`
+# human-atlas
